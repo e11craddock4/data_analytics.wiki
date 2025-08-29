@@ -13,10 +13,10 @@ _Building facebook like button_
 * person can like and dislike a post
 * when post comes up theres attached count of likes
 * maybe paritioned to the user
-functions:
-isPostLiked(user,post_id)->bool
-likePost(user,post_id)->void
-unlikePost(user,post_id)->void
-likeCount(post_id)->long
+functions:<br>
+isPostLiked(user,post_id)->bool<br>
+likePost(user,post_id)->void<br>
+unlikePost(user,post_id)->void<br>
+likeCount(post_id)->long<br>
 
 capacity est: 60k likes per second, 600 like per second max/post
