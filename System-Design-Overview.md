@@ -6,3 +6,17 @@ _Requirements_
 * Fetch short URL - redirects to original long URL
 <br>URLs create 600 mil/month and 10 billion redirects
 <br>8 characters A-Z 0-9 3 trillion possibilities
+
+
+_Building facebook like button_
+* visible on facebook and external 
+* person can like and dislike a post
+* when post comes up theres attached count of likes
+* maybe paritioned to the user
+functions:
+isPostLiked(user,post_id)->bool
+likePost(user,post_id)->void
+unlikePost(user,post_id)->void
+likeCount(post_id)->long
+
+capacity est: 60k likes per second, 600 like per second max/post
